@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greyson Nicholl</title>
+<style>
+:root { --ink: #1f1a17; --paper: #fdfbf7; --accent: #c3142d; --tan: #e8e0d2; --muted: #6b6156; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { border-bottom: 3px solid var(--accent); padding-bottom: 1.5rem; }
+h1 { font-size: 2.2rem; margin: 0; line-height: 1.2; }
+.lede { font-size: 1.25rem; color: var(--muted); margin: 0.25rem 0 0; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 0.6rem; border-bottom: 1px solid var(--tan); padding-bottom: 0.3rem; }
+h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
+.hero { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.hero img { width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); }
+.figure { margin: 1rem 0; } .figure img { max-width: 100%; height: auto; border: 1px solid var(--tan); }
+.meta { color: var(--muted); font-size: 0.95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.chips li { background: var(--tan); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<div>
+<h1>Greyson Nicholl</h1>
+<p class="lede">Hopeful business analyst in the sports industry by acheiving a Bachelor's degree in Business Analytics and Finance, as well as a minor in Sports Analytics</p>
+<p class="meta"><a href="mailto:YOUR-EMAIL@miamioh.edu">nicholg@miamioh.edu</a> &middot; <a href="https://github.com/YOUR-USERNAME">greysonnicholl</a> &middot; <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">https://www.linkedin.com/in/greyson-nicholl-699a43338/</a></p>
+</div>
+</header>
+<section>
+<h2>About</h2>
+<p>I am a Business Analytics and Finance major at Miami University with a minor in Sports Analytics. At Kalitta Air, I support safety operations through hazard identification, risk management, regulatory reporting, recordkeeping, and communication across operational departments. I am building my analytics foundation through coursework in business analytics, databases, programming, statistics, and regression analysis.</p>
+</section>
+<section>
+<h2>Skills</h2>
+<h3>Analytics and Data</h3>
+<ul class="chips">
+<li>Business analytics</li>
+<li>Business statistics</li>
+<li>Applied regression analysis</li>
+<li>Database systems</li>
+</ul>
+<h3>Tools</h3>
+<ul class="chips">
+<li>Power BI</li>
+<li>Microsoft Excel</li>
+<li>Microsoft Word</li>
+<li>Microsoft PowerPoint</li>
+<li>Microsoft Outlook</li>
+<li>Microsoft Teams</li>
+<li>Reliance ETQ Safety Software</li>
+</ul>
+<h3>Aviation Safety</h3>
+<ul class="chips">
+<li>Safety Management Systems</li>
+<li>Hazard identification</li>
+<li>Risk management</li>
+<li>Safety auditing</li>
+<li>FAA Part 121 operations</li>
+<li>ICAO Annex 19</li>
+<li>OSHA standards</li>
+</ul>
+<h3>Programming and Technology</h3>
+<ul class="chips">
+<li>Business programming</li>
+<li>HTML</li>
+</ul>
+</section>
+<section>
+<h2>Projects</h2>
+<article>
+<h3></h3>
+<p>Projects will be added during the Fall 2026 semester</p>
+<ul class="chips">
+<li></li>
+</ul>
+<p class="meta">
+<a href="https://github.com/greysonnicholl/portfolio/tree/main/projects/project-1" rel="noopener"></a>
+</p>
+</article>
+</section>
+<section>
+<h2>Coursework</h2>
+<ul>
+<li>
+<strong>ISA 225 - Principles of Business Analytics</strong>: This course supports my foundation in using business statistics to inform decisions.</li>
+<li>
+<strong>ISA 345 - Database Systems and Data Warehousing</strong>: This course matters because it builds my understanding of database systems and data warehousing.</li>
+<li>
+<strong>ISA 381 - Concepts in Business Programming</strong>: This course supports my work with business programming concepts in Python.</li>
+<li>
+<strong>ISA 391 - Applied Regression Analysis in Business</strong>: This course develops my understanding of applied regression analysis in a business context through R studio.</li>
+<li>
+<strong>ISA 125 - Introduction to Business Statistics</strong>: This course provides a foundation in business statistics.</li>
+<li>
+<strong>ISA 235 - Information Technology and the Intelligent Enterprise</strong>: This course connects information technology to how organizations operate and make decisions.</li>
+</ul>
+</section>
+<section>
+<h2>Experience</h2>
+<article>
+<h3>Safety Coordinator, Kalitta Air</h3>
+<p class="meta">July 2024 - Present</p>
+<ul>
+<li>Support the Safety Department through proactive hazard identification, risk management, regulatory reporting, and safety promotion.</li>
+<li>Maintain safety records and facilitate communication between operational departments while supporting alignment with FAA regulations, ICAO standards, and Kalitta Air policies.</li>
+<li>Use Reliance ETQ Safety Software, Microsoft Office Suite, and Power BI.</li>
+<li>Build knowledge of Safety Management Systems, FAA Part 121 operations, ICAO Annex 19, OSHA standards, safety auditing, risk assessment, voluntary safety programs, and emergency preparedness.</li>
+</ul>
+</article>
+</section>
+<section>
+<h2>Education</h2>
+<p>
+<strong>Miami University, Oxford, Ohio</strong>, Bachelor of Science in Business, Business Analytics and Finance major in Farmer School of Business; Minor in Sports Analytics <span class="meta">Expected May 2028</span>
+</p>
+</section>
+</main>
+</body>
+</html>
