@@ -110,10 +110,15 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <section>
 <h2>Projects</h2>
 <article>
-<h3></h3>
-<p>Projects will be added during the Fall 2026 semester</p>
+<h3>ISA 401 Final Project: What factors determine success for NFL Teams https://github.com/pencedj/ISA401-Final-Project </h3>
+<p>In this project, we used NFL environmental data, QB salary data, player performance data, and offensive and defensive efficiency data to determine what factors are most important in the success of an NFL team over the past 5 seasons.
+I used the NFLVerse R package to get home and away data and offensive and defensive efficiency data, and then made a visual depicting QB salary over the past 5 seasons, as well as analyzed and made conclusions about it. Ultimately we determined
+that QB salary doesn't actually have a huge impact in winning necessarily, but the secondary has a large impact, as well as offensive and defensive efficiency and home field advantage.</p>
 <ul class="chips">
-<li></li>
+<li>Data Scraping</li>
+<li>R Code</li>
+<li>Data Visualization</li>
+<li>Data Analysis</li>
 </ul>
 <p class="meta">
 <a href="https://github.com/greysonnicholl/portfolio/tree/main/projects/project-1" rel="noopener"></a>
